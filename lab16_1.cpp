@@ -42,7 +42,7 @@ void showData(double a[],int N,int M){
 }
 void randData(double *a, int N, int M){
     for(int i = 0; i < N*M; i++){
-        *a++ = ((double)rand() / RAND_MAX);
+        *a++ = (rand()%101 / 100.00);
     }
 }
 void findRowSum(const double *a,double *b,int N,int M){
